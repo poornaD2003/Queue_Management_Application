@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QueueManage - Select Business Type</title>
+  <link rel="stylesheet" href="business-selection.css">
+</head>
+<body>
+  <main class="selection-container">
+    <!-- Header -->
+    <header class="selection-header">
+      <div class="header-logo">
+        <h1>QueueManage</h1>
+        <p>Select your business type to get started</p>
+      </div>
+      <a href="loging.html" class="back-btn">← Back to Login</a>
+    </header>
+
+    <!-- Content -->
+    <div class="selection-content">
+      <div class="selection-wrapper">
+        <h2>What type of business do you manage?</h2>
+        <p class="subtitle">Choose your business category to customize your services</p>
+
+        <div class="business-grid" id="businessGrid">
+          <!-- Business cards will be dynamically inserted here -->
+        </div>
+
+        <div class="info-box">
+          <span class="info-icon">ℹ️</span>
+          <p>Don't worry! You can always change or add more services later from your dashboard.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Loading spinner (hidden by default) -->
+    <div class="loading-spinner" id="loadingSpinner">
+      <div class="spinner"></div>
+      <p>Loading your services...</p>
+    </div>
+  </main>
+
+  <script src="business-selection.js"></script>
+</body>
+</html>

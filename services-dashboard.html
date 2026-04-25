@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QueueManage - Services Dashboard</title>
+  <link rel="stylesheet" href="services-dashboard.css">
+</head>
+<body>
+  <main class="dashboard-container">
+    <!-- Header -->
+    <header class="dashboard-header">
+      <div class="header-content">
+        <h1>QueueManage Services</h1>
+        <p>Manage and organize your services efficiently</p>
+      </div>
+      <div class="header-actions">
+        <a href="business-selection.html" class="change-business-btn">Change Business</a>
+        <a href="loging.html" class="logout-btn">Logout</a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="dashboard-content">
+      <!-- Available Services Section -->
+      <section class="services-section">
+        <div class="section-header">
+          <h2>Available Services</h2>
+          <span class="badge" id="availableCount">6</span>
+        </div>
+        
+        <div class="services-grid" id="availableServices">
+          <!-- Services will be dynamically inserted here -->
+        </div>
+      </section>
+
+      <!-- Selected Services Section -->
+      <section class="selected-section">
+        <div class="section-header">
+          <h2>Selected Services</h2>
+          <span class="badge" id="selectedCount">0</span>
+        </div>
+        
+        <div class="selected-list" id="selectedServices">
+          <div class="empty-state">
+            <p>No services selected yet</p>
+            <span>Add services from the available list</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+          <button class="btn btn-secondary" id="clearAllBtn">Clear All</button>
+          <button class="btn btn-primary" id="confirmBtn">Confirm Selection</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="services-dashboard.js"></script>
+</body>
+</html>
